@@ -1,3 +1,3 @@
-Welcome to the UP wiki!
+![Наш корпус](http://saanvi.ru/img/photosession/progulka_vokrug_krasgau/progulka_vokrug_krasgau_03.jpg)Welcome to the UP wiki!
 Привет всем!
 https://romankuznecov.github.io/UP/enisey/index.htm
